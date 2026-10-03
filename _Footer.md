@@ -1,0 +1,1 @@
+JARVIS-OS · [repo](https://github.com/MuntazarAI/jarvis-os) · [docs site](https://muntazarai.github.io/jarvis-os/) · [releases](https://github.com/MuntazarAI/jarvis-os/releases) — local-first, evidence-driven, bounded autonomy.
